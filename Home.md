@@ -14,3 +14,5 @@
 # Suggested References:
 
 * [Al-Moagam Al-Wageez](https://github.com/muhamed-hassan/references-in-arabic/files/12190866/Al-Moagam.Al-Wageez.pdf)
+
+* [تعلم العربية لغير الناطقين بها](https://github.com/muhamed-hassan/references-in-arabic/files/12190869/default.pdf)
