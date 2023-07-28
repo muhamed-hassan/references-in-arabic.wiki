@@ -4,7 +4,7 @@
 
 # Theories:
 
-* What is [Arabic Language](https://en.wikipedia.org/wiki/Arabic)
+* What is [Arabic Language](https://en.wikipedia.org/wiki/Arabic)?
 
 * [Linguistics](https://en.wikipedia.org/wiki/Linguistics)
 
