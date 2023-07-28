@@ -1,0 +1,13 @@
+![79ba4fec14df94bf10631a37a8eb3452](https://github.com/muhamed-hassan/references-in-arabic/assets/17825804/d657269c-f842-46aa-a1b6-168a7c100c4b)
+
+***
+
+# Theories:
+
+* What is [Arabic Language](https://en.wikipedia.org/wiki/Arabic)
+
+* [Linguistics](https://en.wikipedia.org/wiki/Linguistics)
+
+***
+***
+
