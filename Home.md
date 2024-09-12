@@ -18,3 +18,8 @@
 * [تعلم العربية لغير الناطقين بها](https://github.com/muhamed-hassan/references-in-arabic/files/12190869/default.pdf)
 
 * [Arabic - wikibook](https://en.wikibooks.org/wiki/Arabic/Print_version)
+
+***
+***
+
+[List of countries and territories where **Arabic** is an `official language`](https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Arabic_is_an_official_language)
